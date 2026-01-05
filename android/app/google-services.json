@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500128895952",
+    "project_id": "fir-chat-cef58",
+    "storage_bucket": "fir-chat-cef58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500128895952:android:028a046161168f2333dfd5",
+        "android_client_info": {
+          "package_name": "com.firebasechat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhqaLWQofLEY2RSVMjvIqwiGc7alAuTC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
